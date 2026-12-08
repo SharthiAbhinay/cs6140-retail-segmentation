@@ -1,0 +1,53 @@
+{
+  "model": "M3_tuned",
+  "kind": "point",
+  "seconds": 68.80106109999906,
+  "best_iterations": [
+    {
+      "all": 48
+    },
+    {
+      "all": 66
+    },
+    {
+      "all": 53
+    }
+  ],
+  "features": [
+    "lag_28",
+    "lag_35",
+    "lag_42",
+    "lag_49",
+    "rmean_7",
+    "rstd_7",
+    "rmean_28",
+    "rstd_28",
+    "price",
+    "price_ratio",
+    "price_change",
+    "snap",
+    "wday",
+    "month",
+    "event_type",
+    "dept_id",
+    "item_id"
+  ],
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.09490525874133697,
+    "num_leaves": 255,
+    "min_child_samples": 200,
+    "subsample": 0.6852298530174344,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.662912679069076,
+    "reg_lambda": 0.07554804756926672,
+    "n_estimators": 2000,
+    "verbose": -1,
+    "random_state": 42
+  },
+  "group_params": null,
+  "n_groups": 1,
+  "validation_scores": {
+    "all": 0.9235044315333429
+  }
+}

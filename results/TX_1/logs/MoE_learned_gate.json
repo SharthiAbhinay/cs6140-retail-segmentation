@@ -1,0 +1,95 @@
+{
+  "model": "MoE_learned_gate",
+  "gate": [
+    {
+      "classes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "train_accuracy": 0.6733035351483136,
+      "best_expert_counts": [
+        302,
+        242,
+        369,
+        1548
+      ],
+      "agreement_with_gmm_argmax": 0.39536773669240144
+    },
+    {
+      "classes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "train_accuracy": 0.6383583908980089,
+      "best_expert_counts": [
+        290,
+        277,
+        446,
+        1448
+      ],
+      "agreement_with_gmm_argmax": 0.4108086143843966
+    },
+    {
+      "classes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "train_accuracy": 0.6899634295002032,
+      "best_expert_counts": [
+        250,
+        272,
+        313,
+        1626
+      ],
+      "agreement_with_gmm_argmax": 0.3937423811458757
+    }
+  ],
+  "seconds": 190.8539432999678,
+  "K": 4,
+  "best_iterations": [
+    {
+      "0": 88,
+      "1": 57,
+      "2": 67,
+      "3": 64
+    },
+    {
+      "0": 100,
+      "1": 55,
+      "2": 87,
+      "3": 75
+    },
+    {
+      "0": 86,
+      "1": 288,
+      "2": 63,
+      "3": 53
+    }
+  ],
+  "features": [
+    "lag_28",
+    "lag_35",
+    "lag_42",
+    "lag_49",
+    "rmean_7",
+    "rstd_7",
+    "rmean_28",
+    "rstd_28",
+    "price",
+    "price_ratio",
+    "price_change",
+    "snap",
+    "wday",
+    "month",
+    "event_type",
+    "dept_id"
+  ],
+  "uncertain_threshold": 0.8,
+  "n_uncertain": 1498
+}

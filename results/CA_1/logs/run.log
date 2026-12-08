@@ -1,0 +1,213 @@
+17:11:54 | INFO | Store CA_1 | stages: prepare,segment,core,controls,moe,evaluate | fast=False
+17:11:54 | INFO | Reading sales for store CA_1 ...
+17:11:56 | INFO | Series: 2484 before filtering, 2454 kept, 30 excluded (< 365 days of history).
+17:11:56 | INFO | Reading prices ...
+17:11:59 | INFO | Stage A: computing segmentation features ...
+17:12:04 | INFO |   segmentation features: 500 / 2454 series
+17:12:08 | INFO |   segmentation features: 1000 / 2454 series
+17:12:12 | INFO |   segmentation features: 1500 / 2454 series
+17:12:17 | INFO |   segmentation features: 2000 / 2454 series
+17:12:21 | INFO | PCA kept 3 components (92.5% variance).
+17:12:22 | INFO | k-means: best k by silhouette = 2 (0.367); after merging small clusters: 2 clusters.
+17:12:23 | INFO | GMM: K = 4 by BIC (among K with all components >= 100 series).
+17:12:25 | INFO | Feature panel: 3,814,788 rows x 20 columns.
+17:12:25 | INFO | Stage C: core models (M1-M4).
+17:13:10 | INFO |   M2_ridge: origin 1/3 done (alpha=1000.0).
+17:13:55 | INFO |   M2_ridge: origin 2/3 done (alpha=100.0).
+17:14:42 | INFO |   M2_ridge: origin 3/3 done (alpha=1000.0).
+17:14:57 | INFO |   M3_global: origin 1/3 done.
+17:15:20 | INFO |   M3_global: origin 2/3 done.
+17:15:37 | INFO |   M3_global: origin 3/3 done.
+17:15:37 | INFO |   M3_global finished in 0.9 min.
+17:16:07 | INFO |   M4_per_cluster: origin 1/3 done.
+17:16:33 | INFO |   M4_per_cluster: origin 2/3 done.
+17:17:05 | INFO |   M4_per_cluster: origin 3/3 done.
+17:17:05 | INFO |   M4_per_cluster finished in 1.5 min.
+17:17:05 | INFO | Stage D: controls and robustness.
+17:17:20 | INFO |   M5_global_cluster_label: origin 1/3 done.
+17:17:43 | INFO |   M5_global_cluster_label: origin 2/3 done.
+17:18:00 | INFO |   M5_global_cluster_label: origin 3/3 done.
+17:18:00 | INFO |   M5_global_cluster_label finished in 0.9 min.
+17:18:23 | INFO |   M6_per_department: origin 1/3 done.
+17:18:52 | INFO |   M6_per_department: origin 2/3 done.
+17:42:32 | INFO |   M6_per_department: origin 3/3 done.
+17:42:32 | INFO |   M6_per_department finished in 24.5 min.
+17:43:16 | INFO |   M3_tweedie: Tweedie power 1.1 -> validation MASE 0.8824
+17:43:54 | INFO |   M3_tweedie: Tweedie power 1.3 -> validation MASE 0.8808
+17:44:19 | INFO |   M3_tweedie: Tweedie power 1.5 -> validation MASE 0.8814
+17:45:36 | INFO |   M3_tweedie: origin 1/3 done.
+17:46:16 | INFO |   M3_tweedie: origin 2/3 done.
+17:46:52 | INFO |   M3_tweedie: origin 3/3 done.
+17:46:52 | INFO |   M3_tweedie finished in 2.5 min.
+17:47:34 | INFO |   M4_tweedie: Tweedie power 1.1 -> validation MASE 0.8793
+17:48:11 | INFO |   M4_tweedie: Tweedie power 1.3 -> validation MASE 0.8775
+17:48:36 | INFO |   M4_tweedie: Tweedie power 1.5 -> validation MASE 0.8765
+17:49:21 | INFO |   M4_tweedie: origin 1/3 done.
+17:49:48 | INFO |   M4_tweedie: origin 2/3 done.
+17:50:14 | INFO |   M4_tweedie: origin 3/3 done.
+17:50:14 | INFO |   M4_tweedie finished in 1.6 min.
+17:50:26 | INFO |   M3_tuned: tuning trial 1/20 done.
+17:50:41 | INFO |   M3_tuned: tuning trial 2/20 done.
+17:50:52 | INFO |   M3_tuned: tuning trial 3/20 done.
+17:51:09 | INFO |   M3_tuned: tuning trial 4/20 done.
+18:33:47 | INFO |   M3_tuned: tuning trial 5/20 done.
+18:34:02 | INFO |   M3_tuned: tuning trial 6/20 done.
+18:34:16 | INFO |   M3_tuned: tuning trial 7/20 done.
+18:34:34 | INFO |   M3_tuned: tuning trial 8/20 done.
+18:34:47 | INFO |   M3_tuned: tuning trial 9/20 done.
+18:35:02 | INFO |   M3_tuned: tuning trial 10/20 done.
+18:35:25 | INFO |   M3_tuned: tuning trial 11/20 done.
+18:35:36 | INFO |   M3_tuned: tuning trial 12/20 done.
+18:35:48 | INFO |   M3_tuned: tuning trial 13/20 done.
+18:36:01 | INFO |   M3_tuned: tuning trial 14/20 done.
+18:36:19 | INFO |   M3_tuned: tuning trial 15/20 done.
+18:36:37 | INFO |   M3_tuned: tuning trial 16/20 done.
+18:36:58 | INFO |   M3_tuned: tuning trial 17/20 done.
+18:37:06 | INFO |   M3_tuned: tuning trial 18/20 done.
+18:37:19 | INFO |   M3_tuned: tuning trial 19/20 done.
+18:37:42 | INFO |   M3_tuned: tuning trial 20/20 done.
+18:38:02 | INFO |   M3_tuned: origin 1/3 done.
+18:38:27 | INFO |   M3_tuned: origin 2/3 done.
+18:38:50 | INFO |   M3_tuned: origin 3/3 done.
+18:38:50 | INFO |   M3_tuned finished in 1.1 min.
+18:39:05 | INFO |   M4_tuned: tuning trial 1/20 done.
+20:00:36 | INFO | Store CA_1 | stages: prepare,segment,eda,core,controls,moe,evaluate | fast=False
+20:00:37 | INFO | Loaded processed data: 2454 series.
+20:00:46 | INFO | EDA: descriptive figures and tables.
+20:00:48 | INFO | Feature panel: 3,814,788 rows x 20 columns.
+20:00:48 | INFO | Stage C: core models (M1-M4).
+20:00:48 | INFO |   M1_seasonal_naive: predictions exist, skipping (use --force to recompute).
+20:00:48 | INFO |   M2_ridge: predictions exist, skipping (use --force to recompute).
+20:00:48 | INFO |   M3_global: predictions exist, skipping (use --force to recompute).
+20:00:48 | INFO |   M4_per_cluster: predictions exist, skipping (use --force to recompute).
+20:00:48 | INFO | Stage D: controls and robustness.
+20:00:48 | INFO |   M5_global_cluster_label: predictions exist, skipping (use --force to recompute).
+20:00:48 | INFO |   M6_per_department: predictions exist, skipping (use --force to recompute).
+20:00:48 | INFO |   M3_tweedie: predictions exist, skipping (use --force to recompute).
+20:00:48 | INFO |   M4_tweedie: predictions exist, skipping (use --force to recompute).
+20:00:48 | INFO |   M3_tuned: predictions exist, skipping (use --force to recompute).
+20:01:06 | INFO |   M4_tuned: tuning trial 1/20 done.
+20:01:25 | INFO |   M4_tuned: tuning trial 2/20 done.
+20:01:36 | INFO |   M4_tuned: tuning trial 3/20 done.
+20:01:57 | INFO |   M4_tuned: tuning trial 4/20 done.
+20:02:13 | INFO |   M4_tuned: tuning trial 5/20 done.
+20:02:38 | INFO |   M4_tuned: tuning trial 6/20 done.
+20:02:55 | INFO |   M4_tuned: tuning trial 7/20 done.
+20:03:22 | INFO |   M4_tuned: tuning trial 8/20 done.
+20:03:39 | INFO |   M4_tuned: tuning trial 9/20 done.
+20:03:58 | INFO |   M4_tuned: tuning trial 10/20 done.
+20:04:31 | INFO |   M4_tuned: tuning trial 11/20 done.
+20:04:47 | INFO |   M4_tuned: tuning trial 12/20 done.
+20:05:02 | INFO |   M4_tuned: tuning trial 13/20 done.
+20:05:23 | INFO |   M4_tuned: tuning trial 14/20 done.
+20:05:46 | INFO |   M4_tuned: tuning trial 15/20 done.
+20:06:14 | INFO |   M4_tuned: tuning trial 16/20 done.
+20:06:46 | INFO |   M4_tuned: tuning trial 17/20 done.
+20:06:58 | INFO |   M4_tuned: tuning trial 18/20 done.
+20:07:12 | INFO |   M4_tuned: tuning trial 19/20 done.
+20:07:48 | INFO |   M4_tuned: tuning trial 20/20 done.
+20:08:36 | INFO |   M4_tuned: origin 1/3 done.
+20:09:26 | INFO |   M4_tuned: origin 2/3 done.
+20:10:13 | INFO |   M4_tuned: origin 3/3 done.
+20:10:13 | INFO |   M4_tuned finished in 2.4 min.
+20:20:26 | INFO |   M3_q90: origin 1/3 done.
+21:12:55 | INFO |   M3_q90: origin 2/3 done.
+21:16:49 | INFO |   M3_q90: origin 3/3 done.
+21:16:49 | INFO |   M3_q90 finished in 66.6 min.
+21:19:20 | INFO |   M4_q90: origin 1/3 done.
+22:53:39 | INFO |   M4_q90: origin 2/3 done.
+01:24:58 | INFO |   M4_q90: origin 3/3 done.
+01:24:58 | INFO |   M4_q90 finished in 248.1 min.
+01:24:58 | INFO | Stage E: mixture of experts.
+01:26:11 | INFO |   MoE: origin 1/3 done.
+01:27:21 | INFO |   MoE: origin 2/3 done.
+01:28:25 | INFO |   MoE: origin 3/3 done.
+01:28:25 | INFO |   MoE finished in 3.4 min.
+01:28:25 | INFO | Evaluation: computing metrics and statistical comparisons.
+01:28:34 | INFO | Verdict: SUPPORTED: per-cluster models beat the global model at every origin, significantly in at least one cluster, and by more than the cluster-label control.
+01:28:34 | INFO | loss_function_check: A single global model with a Tweedie loss matches or beats the per-cluster squared-error models; under Tweedie loss, partitioning keeps only 5% of its squared-error gain. Most of the segmentation benefit is a loss-function effect.
+01:28:34 | INFO | concentration: The gain is concentrated in cluster 1 (most intermittent); other clusters gain little or lose accuracy.
+01:28:34 | INFO | Summary written to C:\Users\shart\OneDrive\Desktop\Machien_learning_project\results\CA_1\summary.md
+01:28:34 | INFO | Done.
+09:50:30 | INFO | Store CA_1 | stages: core,evaluate | fast=False
+09:50:30 | INFO | Loaded processed data: 2454 series.
+09:50:54 | INFO | Feature panel: 3,814,788 rows x 20 columns.
+09:50:54 | INFO | Stage C: core models (M1-M4).
+09:50:54 | INFO |   M1_seasonal_naive: predictions exist, skipping (use --force to recompute).
+09:52:36 | INFO |   M2_ridge: origin 1/3 done (alpha=1000.0).
+09:54:22 | INFO |   M2_ridge: origin 2/3 done (alpha=100.0).
+09:55:28 | INFO | Store CA_1 | stages: prepare,segment,eda,core,controls,moe,evaluate | fast=False
+09:55:28 | INFO | Loaded processed data: 2454 series.
+09:55:30 | INFO | EDA: descriptive figures and tables.
+09:55:32 | INFO | Feature panel: 3,814,788 rows x 20 columns.
+09:55:32 | INFO | Stage C: core models (M1-M4).
+09:55:32 | INFO |   M1_seasonal_naive: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M2_ridge: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M3_global: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M4_per_cluster: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO | Stage D: controls and robustness.
+09:55:32 | INFO |   M5_global_cluster_label: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M6_per_department: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M3_tweedie: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M4_tweedie: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M3_tuned: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M4_tuned: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M3_q90: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   M4_q90: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO | Stage E: mixture of experts.
+09:55:32 | INFO |   MoE_soft: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   MoE_hard: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO |   MoE_learned_gate: predictions exist, skipping (use --force to recompute).
+09:55:32 | INFO | Evaluation: computing metrics and statistical comparisons.
+09:55:35 | INFO | Verdict: SUPPORTED: per-cluster models beat the global model at every origin, significantly in at least one cluster, and by more than the cluster-label control.
+09:55:35 | INFO | loss_function_check: A single global model with a Tweedie loss matches or beats the per-cluster squared-error models; under Tweedie loss, partitioning keeps only 5% of its squared-error gain. Most of the segmentation benefit is a loss-function effect.
+09:55:35 | INFO | concentration: The gain is concentrated in cluster 1 (most intermittent); other clusters gain little or lose accuracy.
+09:55:35 | INFO | Summary written to C:\Users\shart\OneDrive\Desktop\Machien_learning_project\results\CA_1\summary.md
+09:55:35 | INFO | Done.
+09:56:03 | INFO | Store CA_1 | stages: core,evaluate | fast=False
+09:56:03 | INFO | Loaded processed data: 2454 series.
+09:56:07 | INFO | Feature panel: 3,814,788 rows x 20 columns.
+09:56:07 | INFO | Stage C: core models (M1-M4).
+09:56:07 | INFO |   M1_seasonal_naive: predictions exist, skipping (use --force to recompute).
+09:57:39 | INFO |   M2_ridge: origin 1/3 done (alpha=1000.0).
+09:58:58 | INFO |   M2_ridge: origin 2/3 done (alpha=100.0).
+09:59:45 | INFO |   M2_ridge: origin 3/3 done (alpha=1000.0).
+09:59:45 | INFO |   M3_global: predictions exist, skipping (use --force to recompute).
+09:59:45 | INFO |   M4_per_cluster: predictions exist, skipping (use --force to recompute).
+09:59:45 | INFO | Evaluation: computing metrics and statistical comparisons.
+09:59:49 | INFO | Verdict: SUPPORTED: per-cluster models beat the global model at every origin, significantly in at least one cluster, and by more than the cluster-label control.
+09:59:49 | INFO | loss_function_check: A single global model with a Tweedie loss matches or beats the per-cluster squared-error models; under Tweedie loss, partitioning keeps only 5% of its squared-error gain. Most of the segmentation benefit is a loss-function effect.
+09:59:49 | INFO | concentration: The gain is concentrated in cluster 1 (most intermittent); other clusters gain little or lose accuracy.
+09:59:49 | INFO | Summary written to C:\Users\shart\OneDrive\Desktop\Machien_learning_project\results\CA_1\summary.md
+09:59:49 | INFO | Done.
+11:19:00 | INFO | Store CA_1 | stages: learning_curve | fast=False
+11:19:00 | INFO | Loaded processed data: 2454 series.
+11:19:05 | INFO | Feature panel: 3,814,788 rows x 20 columns.
+11:19:05 | INFO | Learning curves (origin 3).
+11:19:09 | INFO |   cluster 0, fraction 0.25: core MASE 0.8069
+11:19:13 | INFO |   cluster 0, fraction 0.50: core MASE 0.8202
+11:19:20 | INFO |   cluster 0, fraction 0.75: core MASE 0.8184
+11:19:29 | INFO |   cluster 0, fraction 1.00: core MASE 0.8197
+11:19:34 | INFO |   cluster 1, fraction 0.25: core MASE 1.0757
+11:19:52 | INFO |   cluster 1, fraction 0.50: core MASE 1.0770
+11:20:26 | INFO |   cluster 1, fraction 0.75: core MASE 1.0767
+11:21:29 | INFO |   cluster 1, fraction 1.00: core MASE 1.0753
+11:21:30 | INFO | Learning curves finished in 2.4 min.
+11:21:30 | INFO | Done.
+17:49:44 | INFO | Store CA_1 | stages: evaluate | fast=False
+17:49:44 | INFO | Loaded processed data: 2454 series.
+17:49:47 | INFO | Evaluation: computing metrics and statistical comparisons.
+17:49:51 | INFO | Verdict: SUPPORTED: per-cluster models beat the global model at every origin, significantly in at least one cluster, and by more than the cluster-label control.
+17:49:51 | INFO | loss_function_check: A single global model with a Tweedie loss matches or beats the per-cluster squared-error models; under Tweedie loss, partitioning keeps only 5% of its squared-error gain. Most of the segmentation benefit is a loss-function effect.
+17:49:51 | INFO | concentration: The gain is concentrated in cluster 1 (most intermittent); other clusters gain little or lose accuracy.
+17:49:51 | INFO | Summary written to C:\Users\shart\OneDrive\Desktop\Machien_learning_project\results\CA_1\summary.md
+17:49:51 | INFO | Done.
+18:07:33 | INFO | Store CA_1 | stages: eda,evaluate | fast=False
+18:07:33 | INFO | Loaded processed data: 2454 series.
+18:07:35 | INFO | EDA: descriptive figures and tables.
+18:07:35 | INFO | Evaluation: computing metrics and statistical comparisons.
+18:07:39 | INFO | Verdict: SUPPORTED: per-cluster models beat the global model at every origin, significantly in at least one cluster, and by more than the cluster-label control.
+18:07:39 | INFO | loss_function_check: On MASE, a single global model with a Tweedie loss matches or beats the per-cluster squared-error models, and under Tweedie loss partitioning keeps only 5% of its squared-error gain. This suggests that much of the segmentation benefit can be obtained through the choice of loss function.
+18:07:39 | INFO | concentration: The gain is concentrated in cluster 1 (most intermittent); other clusters gain little or lose accuracy.
+18:07:39 | INFO | Summary written to C:\Users\shart\OneDrive\Desktop\Machien_learning_project\results\CA_1\summary.md
+18:07:39 | INFO | Done.

@@ -1,0 +1,25 @@
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+model & cluster 0 & cluster 1 & all \\
+\midrule
+M1\_seasonal\_naive & 0.9980 & 1.0887 & 1.0505 \\
+M2\_ridge & 0.8514 & 1.1096 & 1.0008 \\
+M3\_global & 0.8251 & 1.1027 & 0.9857 \\
+M4\_per\_cluster & 0.8380 & 0.9908 & 0.9264 \\
+M5\_global\_cluster\_label & 0.8356 & 1.0719 & 0.9724 \\
+M6\_per\_department & 0.8280 & 1.0311 & 0.9455 \\
+M3\_tweedie & 0.8263 & 0.9904 & 0.9213 \\
+M4\_tweedie & 0.8272 & 0.9842 & 0.9181 \\
+M3\_tuned & 0.8288 & 1.0464 & 0.9547 \\
+M4\_tuned & 0.8341 & 0.9899 & 0.9242 \\
+MoE\_hard & 0.8302 & 1.0467 & 0.9555 \\
+MoE\_soft & 0.8298 & 1.0605 & 0.9633 \\
+MoE\_learned\_gate & 0.8231 & 1.0468 & 0.9525 \\
+\bottomrule
+\end{tabular}
+\caption{Mean MASE by k-means cluster, ordered by intermittency (CA\_1).}
+\label{tab:cluster_CA_1}
+\end{table}

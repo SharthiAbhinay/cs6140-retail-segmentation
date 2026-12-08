@@ -1,0 +1,51 @@
+{
+  "model": "M5_global_cluster_label",
+  "kind": "point",
+  "seconds": 55.13978340000176,
+  "best_iterations": [
+    {
+      "all": 81
+    },
+    {
+      "all": 144
+    },
+    {
+      "all": 88
+    }
+  ],
+  "features": [
+    "lag_28",
+    "lag_35",
+    "lag_42",
+    "lag_49",
+    "rmean_7",
+    "rstd_7",
+    "rmean_28",
+    "rstd_28",
+    "price",
+    "price_ratio",
+    "price_change",
+    "snap",
+    "wday",
+    "month",
+    "event_type",
+    "dept_id",
+    "item_id",
+    "cluster"
+  ],
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "min_child_samples": 100,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "n_estimators": 2000,
+    "verbose": -1,
+    "random_state": 42
+  },
+  "group_params": null,
+  "n_groups": 1
+}

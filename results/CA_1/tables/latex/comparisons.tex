@@ -1,0 +1,60 @@
+\begin{table}[h]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrrrrrr}
+\toprule
+A & B & group & n\_series & mean\_diff & ci\_low & ci\_high & p\_holm & rank\_biserial \\
+\midrule
+M3\_global & M4\_per\_cluster & all & 2454 & -0.0593 & -0.0680 & -0.0511 & $<$0.0001 & -0.3784 \\
+M3\_global & M4\_per\_cluster & 0 & 1034 & 0.0128 & 0.0104 & 0.0153 & $<$0.0001 & 0.3845 \\
+M3\_global & M4\_per\_cluster & 1 & 1420 & -0.1119 & -0.1258 & -0.0987 & $<$0.0001 & -0.7492 \\
+M3\_global & M5\_global\_cluster\_label & all & 2454 & -0.0134 & -0.0157 & -0.0111 & $<$0.0001 & -0.3327 \\
+M3\_global & M5\_global\_cluster\_label & 0 & 1034 & 0.0105 & 0.0082 & 0.0126 & $<$0.0001 & 0.3352 \\
+M3\_global & M5\_global\_cluster\_label & 1 & 1420 & -0.0307 & -0.0346 & -0.0276 & $<$0.0001 & -0.7181 \\
+M5\_global\_cluster\_label & M4\_per\_cluster & all & 2454 & -0.0460 & -0.0532 & -0.0393 & $<$0.0001 & -0.3188 \\
+M5\_global\_cluster\_label & M4\_per\_cluster & 0 & 1034 & 0.0024 & 0.0011 & 0.0035 & $<$0.0001 & 0.2653 \\
+M5\_global\_cluster\_label & M4\_per\_cluster & 1 & 1420 & -0.0812 & -0.0925 & -0.0704 & $<$0.0001 & -0.5834 \\
+M3\_global & M6\_per\_department & all & 2454 & -0.0402 & -0.0481 & -0.0330 & $<$0.0001 & -0.2115 \\
+M3\_global & M6\_per\_department & 0 & 1034 & 0.0029 & 0.0009 & 0.0048 & 0.0265 & 0.0797 \\
+M3\_global & M6\_per\_department & 1 & 1420 & -0.0716 & -0.0846 & -0.0597 & $<$0.0001 & -0.3749 \\
+M6\_per\_department & M4\_per\_cluster & all & 2454 & -0.0191 & -0.0240 & -0.0147 & $<$0.0001 & -0.1832 \\
+M6\_per\_department & M4\_per\_cluster & 0 & 1034 & 0.0100 & 0.0076 & 0.0125 & $<$0.0001 & 0.3112 \\
+M6\_per\_department & M4\_per\_cluster & 1 & 1420 & -0.0403 & -0.0489 & -0.0330 & $<$0.0001 & -0.5051 \\
+M3\_global & M3\_tweedie & all & 2454 & -0.0645 & -0.0749 & -0.0552 & $<$0.0001 & -0.4289 \\
+M3\_global & M3\_tweedie & 0 & 1034 & 0.0012 & -0.0018 & 0.0044 & 0.6363 & 0.0170 \\
+M3\_global & M3\_tweedie & 1 & 1420 & -0.1123 & -0.1295 & -0.0975 & $<$0.0001 & -0.6746 \\
+M4\_per\_cluster & M3\_tweedie & all & 2454 & -0.0051 & -0.0085 & -0.0024 & $<$0.0001 & -0.1302 \\
+M4\_per\_cluster & M3\_tweedie & 0 & 1034 & -0.0117 & -0.0150 & -0.0083 & $<$0.0001 & -0.3553 \\
+M4\_per\_cluster & M3\_tweedie & 1 & 1420 & -0.0004 & -0.0052 & 0.0037 & 0.1408 & 0.0451 \\
+M3\_tweedie & M4\_tweedie & all & 2454 & -0.0032 & -0.0047 & -0.0017 & $<$0.0001 & -0.0933 \\
+M3\_tweedie & M4\_tweedie & 0 & 1034 & 0.0009 & -0.0010 & 0.0031 & 0.0091 & 0.0936 \\
+M3\_tweedie & M4\_tweedie & 1 & 1420 & -0.0062 & -0.0083 & -0.0040 & $<$0.0001 & -0.2176 \\
+M3\_tuned & M4\_tuned & all & 2454 & -0.0305 & -0.0359 & -0.0256 & $<$0.0001 & -0.2144 \\
+M3\_tuned & M4\_tuned & 0 & 1034 & 0.0052 & 0.0024 & 0.0082 & $<$0.0001 & 0.3297 \\
+M3\_tuned & M4\_tuned & 1 & 1420 & -0.0565 & -0.0645 & -0.0486 & $<$0.0001 & -0.5038 \\
+M3\_q90 & M4\_q90 & all & 2454 & -0.0047 & -0.0069 & -0.0029 & $<$0.0001 & -0.0942 \\
+M3\_q90 & M4\_q90 & 0 & 1034 & -0.0096 & -0.0144 & -0.0054 & 0.1066 & -0.0579 \\
+M3\_q90 & M4\_q90 & 1 & 1420 & -0.0012 & -0.0019 & -0.0004 & $<$0.0001 & -0.1508 \\
+M1\_seasonal\_naive & M3\_global & all & 2454 & -0.0648 & -0.0800 & -0.0498 & $<$0.0001 & -0.3681 \\
+M1\_seasonal\_naive & M3\_global & 0 & 1034 & -0.1729 & -0.1861 & -0.1604 & $<$0.0001 & -0.7794 \\
+M1\_seasonal\_naive & M3\_global & 1 & 1420 & 0.0140 & -0.0100 & 0.0366 & 0.0043 & -0.0875 \\
+M2\_ridge & M3\_global & all & 2454 & -0.0151 & -0.0217 & -0.0076 & $<$0.0001 & -0.4286 \\
+M2\_ridge & M3\_global & 0 & 1034 & -0.0263 & -0.0303 & -0.0222 & $<$0.0001 & -0.6155 \\
+M2\_ridge & M3\_global & 1 & 1420 & -0.0069 & -0.0184 & 0.0066 & $<$0.0001 & -0.3169 \\
+MoE\_hard & MoE\_soft & all & 2454 & 0.0078 & 0.0062 & 0.0096 & $<$0.0001 & 0.2462 \\
+MoE\_hard & MoE\_soft & 0 & 1034 & -0.0004 & -0.0027 & 0.0019 & 0.0900 & -0.0609 \\
+MoE\_hard & MoE\_soft & 1 & 1420 & 0.0138 & 0.0113 & 0.0162 & $<$0.0001 & 0.4095 \\
+MoE\_soft & MoE\_learned\_gate & all & 2454 & -0.0108 & -0.0143 & -0.0076 & $<$0.0001 & -0.3528 \\
+MoE\_soft & MoE\_learned\_gate & 0 & 1034 & -0.0068 & -0.0111 & -0.0020 & $<$0.0001 & -0.2866 \\
+MoE\_soft & MoE\_learned\_gate & 1 & 1420 & -0.0137 & -0.0188 & -0.0097 & $<$0.0001 & -0.4018 \\
+M4\_per\_cluster & MoE\_soft & all & 2454 & 0.0369 & 0.0311 & 0.0441 & $<$0.0001 & 0.4216 \\
+M4\_per\_cluster & MoE\_soft & 0 & 1034 & -0.0081 & -0.0120 & -0.0041 & $<$0.0001 & -0.2053 \\
+M4\_per\_cluster & MoE\_soft & 1 & 1420 & 0.0697 & 0.0606 & 0.0811 & $<$0.0001 & 0.7635 \\
+MoE\_hard & MoE\_soft & confident\_membership & 1045 & 0.0084 & 0.0072 & 0.0096 & $<$0.0001 & 0.4417 \\
+MoE\_hard & MoE\_soft & uncertain\_membership & 1409 & 0.0074 & 0.0046 & 0.0104 & $<$0.0001 & 0.1569 \\
+\bottomrule
+\end{tabular}}
+\caption{Paired comparisons by cluster: per-series MASE for point forecasts and 0.9-quantile pinball loss for quantile forecasts (B minus A; negative favors B) (CA\_1).}
+\label{tab:comparisons_CA_1}
+\end{table}

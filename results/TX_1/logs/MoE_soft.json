@@ -1,0 +1,45 @@
+{
+  "model": "MoE_soft",
+  "seconds": 190.8539432999678,
+  "K": 4,
+  "best_iterations": [
+    {
+      "0": 88,
+      "1": 57,
+      "2": 67,
+      "3": 64
+    },
+    {
+      "0": 100,
+      "1": 55,
+      "2": 87,
+      "3": 75
+    },
+    {
+      "0": 86,
+      "1": 288,
+      "2": 63,
+      "3": 53
+    }
+  ],
+  "features": [
+    "lag_28",
+    "lag_35",
+    "lag_42",
+    "lag_49",
+    "rmean_7",
+    "rstd_7",
+    "rmean_28",
+    "rstd_28",
+    "price",
+    "price_ratio",
+    "price_change",
+    "snap",
+    "wday",
+    "month",
+    "event_type",
+    "dept_id"
+  ],
+  "uncertain_threshold": 0.8,
+  "n_uncertain": 1498
+}

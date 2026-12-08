@@ -1,0 +1,27 @@
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+model & mase & rmse & pinball\_50 & pinball\_90 \\
+\midrule
+M1\_seasonal\_naive & 1.0505 & 2.7788 & 0.6896 &  \\
+M2\_ridge & 1.0008 & 2.3048 & 0.6118 &  \\
+M3\_global & 0.9857 & 2.2113 & 0.5962 &  \\
+M4\_per\_cluster & 0.9264 & 2.2144 & 0.5899 &  \\
+M5\_global\_cluster\_label & 0.9724 & 2.2094 & 0.5942 &  \\
+M6\_per\_department & 0.9455 & 2.2038 & 0.5924 &  \\
+M3\_tweedie & 0.9213 & 2.2187 & 0.5865 &  \\
+M4\_tweedie & 0.9181 & 2.2192 & 0.5851 &  \\
+M3\_tuned & 0.9547 & 2.2082 & 0.5918 &  \\
+M4\_tuned & 0.9242 & 2.2124 & 0.5889 &  \\
+M3\_q90 &  &  &  & 0.3503 \\
+M4\_q90 &  &  &  & 0.3455 \\
+MoE\_hard & 0.9555 & 2.2117 & 0.5912 &  \\
+MoE\_soft & 0.9633 & 2.2046 & 0.5925 &  \\
+MoE\_learned\_gate & 0.9525 & 2.2648 & 0.5877 &  \\
+\bottomrule
+\end{tabular}
+\caption{Test accuracy averaged over the three origins (CA\_1).}
+\label{tab:aggregate_CA_1}
+\end{table}

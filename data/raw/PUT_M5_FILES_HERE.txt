@@ -1,0 +1,5 @@
+Copy these three files from the Kaggle M5 Forecasting - Accuracy competition into this folder:
+  sales_train_evaluation.csv
+  calendar.csv
+  sell_prices.csv
+Download page: https://www.kaggle.com/competitions/m5-forecasting-accuracy/data

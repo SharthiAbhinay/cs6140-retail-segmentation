@@ -1,0 +1,35 @@
+# Python environments and caches
+.ML/
+.venv/
+fresh_env/
+__pycache__/
+*.pyc
+
+# M5 data: download it from Kaggle (see README). Raw and processed data are not redistributed here.
+data/raw/*
+!data/raw/PUT_M5_FILES_HERE.txt
+data/processed/
+data/synthetic/
+data/processed_synthetic/
+
+# Trial and smoke-test outputs (the final results in results/ ARE committed)
+results_fast/
+results_synthetic/
+results_synthetic_fast/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.bbl
+report/*.blg
+report/*.synctex.gz
+
+# Archives, OS and editor files
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,58 @@
+{
+  "central": {
+    "criterion_a_all_origins": true,
+    "criterion_b_ci_excludes_zero_in_a_cluster": true,
+    "criterion_c_beats_label_control": true,
+    "improvement_M4_over_M3": 0.059338723966329554,
+    "improvement_M5_over_M3": 0.013373044889172125,
+    "M5_significant_overall": true,
+    "M4_significant_overall": true,
+    "verdict": "SUPPORTED: per-cluster models beat the global model at every origin, significantly in at least one cluster, and by more than the cluster-label control.",
+    "rmse_M3": 2.2112648023936377,
+    "rmse_M4": 2.214371228863573,
+    "metric_note": "The decision rule uses MASE. Per-cluster models do not improve RMSE (2.2144 vs 2.2113), which is dominated by high-volume series."
+  },
+  "concentration": {
+    "per_cluster": {
+      "0": {
+        "n_series": 1034,
+        "mean_gain": -0.012847569661539418,
+        "share_of_total_gain": -0.09122812703229655,
+        "significant_gain": false,
+        "significant_loss": true
+      },
+      "1": {
+        "n_series": 1420,
+        "mean_gain": 0.11190254622774981,
+        "share_of_total_gain": 1.0912281270322965,
+        "significant_gain": true,
+        "significant_loss": false
+      }
+    },
+    "most_intermittent_cluster": "1",
+    "gain_concentrated_in_most_intermittent_cluster": true,
+    "interpretation": "The gain is concentrated in cluster 1 (most intermittent); other clusters gain little or lose accuracy."
+  },
+  "loss_function_check": {
+    "gain_from_partitioning_squared_error": 0.059338723966329554,
+    "gain_from_partitioning_tweedie": 0.0031897765905708475,
+    "share_of_gain_remaining_under_tweedie": 0.053755395757765466,
+    "partitioning_significant_under_tweedie": true,
+    "tweedie_global_vs_per_cluster_squared_error": -0.005126026403227346,
+    "interpretation": "On MASE, a single global model with a Tweedie loss matches or beats the per-cluster squared-error models, and under Tweedie loss partitioning keeps only 5% of its squared-error gain. This suggests that much of the segmentation benefit can be obtained through the choice of loss function."
+  },
+  "tuning_check": {
+    "gain_from_partitioning_tuned": 0.03049162785412618,
+    "significant": true
+  },
+  "soft_vs_hard": {
+    "criterion_a_all_origins": false,
+    "criterion_b_ci_excludes_zero": false,
+    "gain_uncertain_series": -0.007434110186724317,
+    "verdict": "NOT SUPPORTED: soft gating does not reliably beat hard gating."
+  },
+  "learned_gate": {
+    "gain_over_soft_gate": 0.010764138063844908,
+    "significant": true
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "model": "M6_per_department",
+  "kind": "point",
+  "seconds": 1471.9828313000035,
+  "best_iterations": [
+    {
+      "0": 54,
+      "1": 92,
+      "2": 65,
+      "3": 161,
+      "4": 356
+    },
+    {
+      "0": 69,
+      "1": 387,
+      "2": 89,
+      "3": 392,
+      "4": 75
+    },
+    {
+      "0": 30,
+      "1": 74,
+      "2": 109,
+      "3": 99,
+      "4": 104
+    }
+  ],
+  "features": [
+    "lag_28",
+    "lag_35",
+    "lag_42",
+    "lag_49",
+    "rmean_7",
+    "rstd_7",
+    "rmean_28",
+    "rstd_28",
+    "price",
+    "price_ratio",
+    "price_change",
+    "snap",
+    "wday",
+    "month",
+    "event_type",
+    "dept_id",
+    "item_id"
+  ],
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "min_child_samples": 100,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "n_estimators": 2000,
+    "verbose": -1,
+    "random_state": 42
+  },
+  "group_params": null,
+  "n_groups": 5
+}

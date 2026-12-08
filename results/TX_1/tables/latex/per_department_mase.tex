@@ -1,0 +1,26 @@
+\begin{table}[h]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+model & FOODS\_1 & FOODS\_2 & FOODS\_3 & HOUSEHOLD\_1 & HOUSEHOLD\_2 & all \\
+\midrule
+M1\_seasonal\_naive & 1.1025 & 1.0026 & 0.9794 & 1.7896 & 1.2472 & 1.2224 \\
+M2\_ridge & 1.0917 & 1.0171 & 1.0952 & 1.7972 & 1.3114 & 1.2771 \\
+M3\_global & 1.0766 & 1.0160 & 0.9738 & 1.7452 & 1.4478 & 1.2525 \\
+M4\_per\_cluster & 1.0117 & 0.9379 & 0.9143 & 1.6524 & 1.1723 & 1.1376 \\
+M5\_global\_cluster\_label & 1.0568 & 0.9924 & 0.9560 & 1.7396 & 1.4703 & 1.2446 \\
+M6\_per\_department & 1.1681 & 0.9334 & 1.0170 & 1.8812 & 1.1543 & 1.2298 \\
+M3\_tweedie & 1.0056 & 0.9353 & 0.9071 & 1.6603 & 1.1516 & 1.1317 \\
+M4\_tweedie & 1.0016 & 0.9359 & 0.9058 & 1.6489 & 1.1665 & 1.1317 \\
+M3\_tuned & 1.0632 & 0.9998 & 0.9584 & 1.6647 & 1.3921 & 1.2149 \\
+M4\_tuned & 1.0073 & 0.9355 & 0.9108 & 1.6451 & 1.1682 & 1.1333 \\
+MoE\_hard & 1.0431 & 0.9751 & 0.9472 & 1.6710 & 1.2376 & 1.1748 \\
+MoE\_soft & 1.0542 & 0.9919 & 0.9618 & 1.6839 & 1.3180 & 1.2027 \\
+MoE\_learned\_gate & 0.9978 & 0.9389 & 0.9120 & 1.6453 & 1.2324 & 1.1468 \\
+\bottomrule
+\end{tabular}}
+\caption{Mean MASE by department (TX\_1).}
+\label{tab:dept_TX_1}
+\end{table}

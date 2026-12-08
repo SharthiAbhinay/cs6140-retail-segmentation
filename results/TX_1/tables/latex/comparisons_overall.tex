@@ -1,0 +1,28 @@
+\begin{table}[h]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+A & B & mean\_A & mean\_B & mean\_diff & ci\_low & ci\_high & rank\_biserial \\
+\midrule
+M3\_global & M4\_per\_cluster & 1.2525 & 1.1376 & -0.1149 & -0.1380 & -0.0974 & -0.4540 \\
+M3\_global & M5\_global\_cluster\_label & 1.2525 & 1.2446 & -0.0079 & -0.0115 & -0.0028 & -0.1902 \\
+M5\_global\_cluster\_label & M4\_per\_cluster & 1.2446 & 1.1376 & -0.1070 & -0.1338 & -0.0888 & -0.3988 \\
+M3\_global & M6\_per\_department & 1.2525 & 1.2298 & -0.0227 & -0.0523 & 0.0271 & 0.0528 \\
+M6\_per\_department & M4\_per\_cluster & 1.2298 & 1.1376 & -0.0922 & -0.1567 & -0.0553 & -0.2402 \\
+M3\_global & M3\_tweedie & 1.2525 & 1.1317 & -0.1209 & -0.1414 & -0.1050 & -0.5384 \\
+M4\_per\_cluster & M3\_tweedie & 1.1376 & 1.1317 & -0.0060 & -0.0100 & -0.0014 & -0.0965 \\
+M3\_tweedie & M4\_tweedie & 1.1317 & 1.1317 & 0.0000 & -0.0040 & 0.0035 & 0.0313 \\
+M3\_tuned & M4\_tuned & 1.2149 & 1.1333 & -0.0816 & -0.0938 & -0.0665 & -0.4224 \\
+M3\_q90 & M4\_q90 & 0.2903 & 0.2875 & -0.0028 & -0.0046 & -0.0009 & -0.0886 \\
+M1\_seasonal\_naive & M3\_global & 1.2224 & 1.2525 & 0.0302 & 0.0117 & 0.0498 & -0.0828 \\
+M2\_ridge & M3\_global & 1.2771 & 1.2525 & -0.0246 & -0.0331 & -0.0155 & -0.3969 \\
+MoE\_hard & MoE\_soft & 1.1748 & 1.2027 & 0.0279 & 0.0243 & 0.0319 & 0.2453 \\
+MoE\_soft & MoE\_learned\_gate & 1.2027 & 1.1468 & -0.0559 & -0.0600 & -0.0519 & -0.7470 \\
+M4\_per\_cluster & MoE\_soft & 1.1376 & 1.2027 & 0.0651 & 0.0582 & 0.0719 & 0.5051 \\
+\bottomrule
+\end{tabular}}
+\caption{Paired comparisons over all series: per-series MASE for point forecasts and 0.9-quantile pinball loss for quantile forecasts (B minus A; negative favors B) (TX\_1).}
+\label{tab:comparisons_overall_TX_1}
+\end{table}

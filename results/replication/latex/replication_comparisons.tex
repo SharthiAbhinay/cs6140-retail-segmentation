@@ -1,0 +1,22 @@
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{llrrl}
+\toprule
+A & B & CA\_1\_mean\_diff & TX\_1\_mean\_diff & replicates \\
+\midrule
+M3\_global & M4\_per\_cluster & -0.0593 & -0.1149 & yes \\
+M3\_global & M5\_global\_cluster\_label & -0.0134 & -0.0079 & yes \\
+M5\_global\_cluster\_label & M4\_per\_cluster & -0.0460 & -0.1070 & yes \\
+M6\_per\_department & M4\_per\_cluster & -0.0191 & -0.0922 & yes \\
+M3\_global & M3\_tweedie & -0.0645 & -0.1209 & yes \\
+M3\_tweedie & M4\_tweedie & -0.0032 & 0.0000 & no \\
+M3\_tuned & M4\_tuned & -0.0305 & -0.0816 & yes \\
+M3\_q90 & M4\_q90 & -0.0047 & -0.0028 & yes \\
+MoE\_hard & MoE\_soft & 0.0078 & 0.0279 & yes \\
+MoE\_soft & MoE\_learned\_gate & -0.0108 & -0.0559 & yes \\
+\bottomrule
+\end{tabular}
+\caption{Key comparisons in each store (mean MASE difference, B minus A).}
+\label{tab:replication_comparisons}
+\end{table}

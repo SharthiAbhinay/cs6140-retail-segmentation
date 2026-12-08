@@ -1,0 +1,28 @@
+\begin{table}[h]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrll}
+\toprule
+model & CA\_1\_mase & CA\_1\_rmse & TX\_1\_mase & TX\_1\_rmse & CA\_1\_pinball\_90 & TX\_1\_pinball\_90 & CA\_1\_rank & TX\_1\_rank \\
+\midrule
+M1\_seasonal\_naive & 1.0505 & 2.7788 & 1.2224 & 2.3747 &  &  & 13 & 9 \\
+M2\_ridge & 1.0008 & 2.3048 & 1.2771 & 1.9286 &  &  & 12 & 13 \\
+M3\_global & 0.9857 & 2.2113 & 1.2525 & 1.9385 &  &  & 11 & 12 \\
+M4\_per\_cluster & 0.9264 & 2.2144 & 1.1376 & 1.9421 &  &  & 4 & 4 \\
+M5\_global\_cluster\_label & 0.9724 & 2.2094 & 1.2446 & 1.9397 &  &  & 10 & 11 \\
+M6\_per\_department & 0.9455 & 2.2038 & 1.2298 & 1.9541 &  &  & 5 & 10 \\
+M3\_tweedie & 0.9213 & 2.2187 & 1.1317 & 1.8919 &  &  & 2 & 1 \\
+M4\_tweedie & 0.9181 & 2.2192 & 1.1317 & 1.8986 &  &  & 1 & 2 \\
+M3\_tuned & 0.9547 & 2.2082 & 1.2149 & 1.9299 &  &  & 7 & 8 \\
+M4\_tuned & 0.9242 & 2.2124 & 1.1333 & 1.9355 &  &  & 3 & 3 \\
+M3\_q90 &  &  &  &  & 0.3503 & 0.2903 &  &  \\
+M4\_q90 &  &  &  &  & 0.3455 & 0.2875 &  &  \\
+MoE\_hard & 0.9555 & 2.2117 & 1.1748 & 1.9127 &  &  & 8 & 6 \\
+MoE\_soft & 0.9633 & 2.2046 & 1.2027 & 1.9087 &  &  & 9 & 7 \\
+MoE\_learned\_gate & 0.9525 & 2.2648 & 1.1468 & 2.0108 &  &  & 6 & 5 \\
+\bottomrule
+\end{tabular}}
+\caption{Test accuracy by model in each store (mean over the three origins).}
+\label{tab:replication_metrics}
+\end{table}

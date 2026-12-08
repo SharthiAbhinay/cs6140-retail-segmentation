@@ -1,0 +1,11 @@
+A,B,CA_1_mean_diff,CA_1_ci,CA_1_result,TX_1_mean_diff,TX_1_ci,TX_1_result,replicates
+M3_global,M4_per_cluster,-0.05933872396632965,"[-0.0680, -0.0511]",B better (significant),-0.11490392894330688,"[-0.1380, -0.0974]",B better (significant),True
+M3_global,M5_global_cluster_label,-0.013373044889172174,"[-0.0157, -0.0111]",B better (significant),-0.007936095273292868,"[-0.0115, -0.0028]",B better (significant),True
+M5_global_cluster_label,M4_per_cluster,-0.04596567907715748,"[-0.0532, -0.0393]",B better (significant),-0.10696783367001401,"[-0.1338, -0.0888]",B better (significant),True
+M6_per_department,M4_per_cluster,-0.019101974143020704,"[-0.0240, -0.0147]",B better (significant),-0.09220295161022506,"[-0.1567, -0.0553]",B better (significant),True
+M3_global,M3_tweedie,-0.06446475036955693,"[-0.0749, -0.0552]",B better (significant),-0.12086918260468786,"[-0.1414, -0.1050]",B better (significant),True
+M3_tweedie,M4_tweedie,-0.003189776590570817,"[-0.0047, -0.0017]",B better (significant),1.1189398813526886e-05,"[-0.0040, 0.0035]",no significant difference,False
+M3_tuned,M4_tuned,-0.03049162785412621,"[-0.0359, -0.0256]",B better (significant),-0.08161344409070576,"[-0.0938, -0.0665]",B better (significant),True
+M3_q90,M4_q90,-0.004731114572247266,"[-0.0069, -0.0029]",B better (significant),-0.0027810720856922128,"[-0.0046, -0.0009]",B better (significant),True
+MoE_hard,MoE_soft,0.007837098881618376,"[0.0062, 0.0096]",B worse (significant),0.027946799452064738,"[0.0243, 0.0319]",B worse (significant),True
+MoE_soft,MoE_learned_gate,-0.010764138063844804,"[-0.0143, -0.0076]",B better (significant),-0.055918418501500436,"[-0.0600, -0.0519]",B better (significant),True

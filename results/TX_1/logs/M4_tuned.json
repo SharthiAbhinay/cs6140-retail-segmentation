@@ -1,0 +1,72 @@
+{
+  "model": "M4_tuned",
+  "kind": "point",
+  "seconds": 119.53514429996721,
+  "best_iterations": [
+    {
+      "0": 125,
+      "1": 139
+    },
+    {
+      "0": 84,
+      "1": 113
+    },
+    {
+      "0": 99,
+      "1": 104
+    }
+  ],
+  "features": [
+    "lag_28",
+    "lag_35",
+    "lag_42",
+    "lag_49",
+    "rmean_7",
+    "rstd_7",
+    "rmean_28",
+    "rstd_28",
+    "price",
+    "price_ratio",
+    "price_change",
+    "snap",
+    "wday",
+    "month",
+    "event_type",
+    "dept_id",
+    "item_id"
+  ],
+  "params": null,
+  "group_params": {
+    "0": {
+      "objective": "regression",
+      "learning_rate": 0.03846646010371602,
+      "num_leaves": 255,
+      "min_child_samples": 200,
+      "subsample": 0.583486459953852,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.9070101923330174,
+      "reg_lambda": 0.0012326741610799747,
+      "n_estimators": 2000,
+      "verbose": -1,
+      "random_state": 42
+    },
+    "1": {
+      "objective": "regression",
+      "learning_rate": 0.038599285312520645,
+      "num_leaves": 255,
+      "min_child_samples": 50,
+      "subsample": 0.6169697429326704,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.9267015366340831,
+      "reg_lambda": 0.0017108461891527722,
+      "n_estimators": 2000,
+      "verbose": -1,
+      "random_state": 42
+    }
+  },
+  "n_groups": 2,
+  "validation_scores": {
+    "0": 0.8286259505791185,
+    "1": 1.0290359686493655
+  }
+}

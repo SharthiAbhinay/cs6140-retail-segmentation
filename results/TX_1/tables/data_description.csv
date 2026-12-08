@@ -1,0 +1,7 @@
+department,n_series,mean_intermittency,median_weekly_volume,mean_seasonal_strength,median_history_days
+FOODS_1,216,0.6352,4.0727,0.3607,1813.5
+FOODS_2,392,0.6192,4.4286,0.3682,1812.5
+FOODS_3,817,0.5458,5.3563,0.3792,1779.0
+HOUSEHOLD_1,525,0.5315,5.4675,0.3813,1567.0
+HOUSEHOLD_2,511,0.801,1.3908,0.3604,1809.0
+all,2461,0.6153,3.855,0.3724,1772.0

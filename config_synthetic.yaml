@@ -1,0 +1,78 @@
+# Smoke-test configuration for synthetic data (checks the pipeline runs; NOT real results).
+# Paths are relative to this file.
+
+data_dir: data/synthetic        # created by: python tools/make_synthetic_m5.py
+processed_dir: data/processed_synthetic
+results_dir: results_synthetic
+
+store: CA_1                     # primary store; run again with --store TX_1 for replication
+categories: [FOODS, HOUSEHOLD]
+n_days: 1941                    # days in sales_train_evaluation.csv
+horizon: 28
+test_starts: [1858, 1886, 1914] # first day of each 28-day test window (three rolling origins)
+seg_cutoff: 1830                # segmentation features use only days < 1830 (leakage control)
+min_history_days: 365           # series need >= 365 days of history (after trimming) before seg_cutoff
+seed: 42
+
+segmentation:
+  k_min: 2
+  k_max: 8
+  pca_variance: 0.90
+  min_cluster_size: 15          # small, because the synthetic data has few series
+  kmeans_n_init: 20
+  gmm_n_init: 5
+  log_features: [cv, mean_weekly_volume]
+  winsorize_features: [trend]   # clipped to the 1st-99th percentile
+
+features:
+  lags: [28, 35, 42, 49]        # all lags >= horizon, so no information from the test window is used
+  roll_windows: [7, 28]         # rolling mean/std of the 28-day-lagged series
+  train_history_days: null      # null = all history; e.g. 730 trains on the last two years only
+
+lightgbm:
+  params:
+    objective: regression
+    learning_rate: 0.05
+    num_leaves: 63
+    min_child_samples: 100
+    subsample: 0.8
+    subsample_freq: 1
+    colsample_bytree: 0.8
+    reg_lambda: 1.0
+    n_estimators: 2000
+    verbose: -1
+  early_stopping_rounds: 100
+  refit_on_validation: true     # refit on train+validation with the early-stopped number of trees
+
+ridge_alphas: [0.1, 1.0, 10.0, 100.0, 1000.0]
+tweedie_powers: [1.1, 1.3, 1.5]
+quantile_alpha: 0.9
+
+tuning:
+  n_trials: 20                  # same number of random-search trials for the global model and for each cluster model
+  origin_index: 0               # tune on the earliest origin's validation window
+
+moe:
+  uncertain_threshold: 0.8      # series with max posterior < 0.8 are "uncertain membership"
+
+stats:
+  n_bootstrap: 1000
+  alpha: 0.05
+
+learning_curve:
+  fractions: [0.25, 0.5, 0.75, 1.0]
+  origin_index: 2
+
+# Applied when you pass --fast (for quick trial runs; not for final results).
+fast_overrides:
+  features:
+    train_history_days: 730
+  lightgbm:
+    params:
+      learning_rate: 0.1
+      n_estimators: 400
+    early_stopping_rounds: 30
+  tuning:
+    n_trials: 4
+  stats:
+    n_bootstrap: 200
